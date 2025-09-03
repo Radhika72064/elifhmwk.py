@@ -1,0 +1,82 @@
+alphabet = float(input("enter your character and we will check if it's part of the alphabet"))
+
+if alphabet == a:
+    print("It's a letter of the alphabet")
+
+elif alphabet == b:
+    print("It's a letter of the alphabet")
+
+elif alphabet == c:
+    print("It's a letter of the alphabet")
+
+elif alphabet == d:
+    print("It's a letter of the alphabet")
+
+elif alphabet == e:
+    print("It's a letter of the alphabet")
+
+elif alphabet == f:
+    print("It's a letter of the alphabet")
+
+elif alphabet == g:
+    print("It's a letter of the alphabet")
+
+elif alphabet == h:
+    print("It's a letter of the alphabet")
+
+elif alphabet == i:
+    print("It's a letter of the alphabet")
+
+elif alphabet == j:
+    print("It's a letter of the alphabet")
+
+elif alphabet == k:
+    print("It's a letter of the alphabet")
+
+elif alphabet == l:
+    print("It's a letter of the alphabet")
+
+elif alphabet == m:
+    print("It's a letter of the alphabet")
+
+elif alphabet == n:
+    print("It's a letter of the alphabet")
+
+elif alphabet == o:
+    print("It's a letter of the alphabet")
+
+elif alphabet == p:
+    print("It's a letter of the alphabet")
+
+elif alphabet == q:
+    print("It's a letter of the alphabet")
+
+elif alphabet == r:
+    print("It's a letter of the alphabet")
+
+elif alphabet == s:
+    print("It's a letter of the alphabet")
+
+elif alphabet == t:
+    print("It's a letter of the alphabet")
+
+elif alphabet == u:
+    print("It's a letter of the alphabet")
+
+elif alphabet == v:
+    print("It's a letter of the alphabet")
+
+elif alphabet == w:
+    print("It's a letter of the alphabet")
+
+elif alphabet == x:
+    print("It's a letter of the alphabet")
+
+elif alphabet == y:
+    print("It's a letter of the alphabet")
+
+elif alphabet == z:
+    print("It's a letter of the alphabet")
+
+else:
+    print("It is not a letter of the alphabet")
